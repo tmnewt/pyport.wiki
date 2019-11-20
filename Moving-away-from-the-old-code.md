@@ -6,7 +6,7 @@ I'm proud to admit that the original code I wrote is terrible. The first draft o
 
 That is all just to optimize the portfolio. And it requires knowing when and where to manually enter the necessary values. While the process is perfectly logical, executing it is maddeningly difficult.  
 
-Using classes would be much better. Things would be well defined. Users could easily extend the classes.
+Using classes would be much better. Things would be well defined. Things would be documented. User's would know where to assign values. Users could easily extend the classes. 
 
 ***
 
